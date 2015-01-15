@@ -71,6 +71,13 @@ Keybinding         | Description
 Highlights uncommitted changes on the left side of the window, allows you to jump between
 and revert them selectively.
 
+Keybinding         | Description
+-------------------|------------------------------------------------------------
+<kbd>C-x v =</kbd>     | `diff-hl-diff-goto-hunk'
+<kbd>C-x v n</kbd>     | `diff-hl-revert-hunk'
+<kbd>C-x v [</kbd>     | `diff-hl-previous-hunk'  
+<kbd>C-x v ]</kbd>     | `diff-hl-next-hunk'       
+
 [[Github](https://github.com/dgutov/diff-hl)] [[Demo](https://github.com/dgutov/diff-hl#screenshots)]
 
 #### Diminish
