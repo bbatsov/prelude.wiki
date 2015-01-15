@@ -1,13 +1,16 @@
 List of included packages in core of prelude, descriptions are mostly copied form original source.
 
-
 #### Ace jump mode
 A minor mode of Emacs which help you to move the
 cursor within Emacs. You can move your cursor to **ANY** position (
 across window and frame ) in emacs by using only **3 times key
 press**.
 
-For keybindings refer to [Key-chords](#key-chords) section
+Keybinding         | Description
+-------------------|------------------------------------------------------------
+<kbd>jj</kbd>   | Jump to the beginning of a word(`ace-jump-word-mode`)
+<kbd>jk</kbd>   | Jump to a character(`ace-jump-char-mode`)
+<kbd>jl</kbd>   | Jump to the beginning of a line(`ace-jump-line-mode`)
 
 [[Github](https://github.com/winterTTr/ace-jump-mode)] [[Demo](http://emacsrocks.com/e10.html)]
 
@@ -15,7 +18,9 @@ For keybindings refer to [Key-chords](#key-chords) section
 An extension for `ace-jump-mode` and the native `bs` buffer menu
 that lets you hop to Emacs buffers in two key strokes.
 
-Binded to <kbd>C-c J</kbd> and <kbd>Super-></kbd>
+Keybinding         | Description
+-------------------|------------------------------------------------------------
+<kbd>C-c J</kbd> or <kbd>Super-></kbd>   | Jump between buffers
 
 [[Github](https://github.com/waymondo/ace-jump-buffer)]
 
@@ -24,7 +29,9 @@ Quickly switch windows using `ace-jump-mode`. Also check
 out Xah Lee's article on this subject which suggests another workflow
 [Emacs: Effective Windows Management](http://ergoemacs.org/emacs/emacs_effective_windows_management.html)
 
-Binded to <kbd>Super-w</kbd>
+Keybinding         | Description
+-------------------|------------------------------------------------------------
+<kbd>C-c J</kbd> or <kbd>Super-></kbd>   | Jump between windows
 
 [[Github](https://github.com/abo-abo/ace-window)] [[Demo](http://oremacs.com/download/ace-window.gif)]
 
@@ -32,7 +39,10 @@ Binded to <kbd>Super-w</kbd>
 A minor mode which displays current match and total matches information in the mode-line
 in various search modes.
 
-Binded to <kbd>M-%</kbd> and <kbd>C-M-%</kbd>
+Keybinding         | Description
+-------------------|------------------------------------------------------------
+<kbd>M-%</kbd>     | `anzu-query-replace`
+<kbd>C-M-%</kbd>     | `anzu-query-replace-regexp`
 
 [[Github](https://github.com/syohex/emacs-anzu)] [[Demo](https://github.com/syohex/emacs-anzu#screenshot)]
 
@@ -44,15 +54,16 @@ recently to find out if you killed that piece of text that you think
 you killed, but you're not quite sure? If so, then
 `browse-kill-ring` is the Emacs extension for you.
 
-For keybindings refer to [Key-chords](#key-chords) section
+Keybinding         | Description
+-------------------|------------------------------------------------------------
+<kbd>yy</kbd>     | Browse the kill ring
 
 [[Github](https://github.com/browse-kill-ring/browse-kill-ring)]
 
 #### Discover my major
-Discover key bindings and their meaning for the current Emacs major
-mode.
-
-Binded to <kbd>C-h C-m</kbd>
+Keybinding         | Description
+-------------------|------------------------------------------------------------
+<kbd>C-h C-m</kbd>     | Display key bindings of current major mode and descriptions of every binding.
 
 [[Github](https://github.com/steckerhalter/discover-my-major)] [[Demo 1](https://camo.githubusercontent.com/b4e0f7edaad75278e969f33900e208c8dd977b4d/68747470733a2f2f7261772e6769746875622e636f6d2f737465636b657268616c7465722f646973636f7665722d6d792d6d616a6f722f6d61737465722f7061636b6167652d6d656e752d6d6f64652e706e67)] [[Demo 2](https://camo.githubusercontent.com/282f25dcf0292d87f0b0919e66b7227cecd0bea1/68747470733a2f2f7261772e6769746875622e636f6d2f737465636b657268616c7465722f646973636f7665722d6d792d6d616a6f722f6d61737465722f6769742d636f6d6d69742d6d6f64652e706e67)]
 
@@ -86,7 +97,9 @@ You can expand/shrink selection selection with `+`, `-` or append it to last kil
 #### Expand region
 Expand region increases the selected region by semantic units.
 
-Binded to <kbd>C-=</kbd>
+Keybinding         | Description
+-------------------|------------------------------------------------------------
+<kbd>C-=</kbd>     | Run `expand-region` (incremental text selection)
 
 [[Github](https://github.com/magnars/expand-region.el)] [[Demo](http://emacsrocks.com/e09.html)]
 
@@ -135,7 +148,9 @@ Before: C-p C-k C-n M-^ ) C-j C-y M-r C-x z z M-2 M-g M-g C-x C-s
 After:    p   k   n g ^ )   j   y g r     . .   2   g   g   x   s
 ```
 
-Toggle between God mode and non-God mode with <kbd>Super-g</kbd>
+Keybinding         | Description
+-------------------|------------------------------------------------------------
+<kbd>Super-g</kbd>  | Toggle between God mode and non-God mode
 
 [[Github](https://github.com/chrisdone/god-mode)] [[Blog post from auther](http://chrisdone.com/posts/god-mode)]
 
@@ -223,6 +238,9 @@ Smartparens is minor mode for Emacs that *deals with parens pairs and tries to b
 
 #### Undo tree
 See Emacs undo history as tree and move between branches. This package makes easier to [undo in region](https://github.com/emacsmirror/undo-tree/blob/master/undo-tree.el#L593). Also saves undo history persistently.
-For keybindings refer to [Key-chords](#key-chords) section.
+
+Keybinding           | Description
+---------------------|------------------------------------------------------------
+<kbd>uu</kbd> | View edits as a tree(`undo-tree-visualize`)
 
 [[Github](https://github.com/emacsmirror/undo-tree)] [[Demo](http://www.emacswiki.org/pics/static/UndoTreeScreenshot)]
