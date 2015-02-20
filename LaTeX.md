@@ -4,13 +4,13 @@ For example, you could make the file `~/.emacs.d/personal/latex.el`.
 
 ### XeTeX
 
-```
+```elisp
 (setq-default TeX-engine 'xetex)
 ```
 
 ### SyncTeX
 
-```
+```elisp
 (setq TeX-source-correlate-mode t)
 ```
 (On Fedora 21 GNOME version, this will get you a wonderfully working setup with Evince.)
