@@ -1,4 +1,4 @@
-List of included packages in core of prelude, descriptions are mostly copied form original source.
+List of included packages in core of prelude, descriptions are mostly copied from original source.
 
 #### Ace jump mode
 A minor mode of Emacs which help you to move the
